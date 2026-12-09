@@ -1,0 +1,32 @@
+
+.nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    background-color: chocolate;
+    padding: 10px;
+    margin: 0;
+    list-style: none;
+}
+
+.list {
+    list-style: none;
+    background-color: brown;
+    color: white;
+    border-radius: 10px;
+    padding: 10px 15px;
+    margin: 0;
+}
+
+.list:hover {
+    background-color: burlywood;
+    cursor: pointer;
+    color: black;
+}
+
+.heading {
+    padding: 10px;
+    color: white;
+    margin: 0;
+}
