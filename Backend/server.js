@@ -14,7 +14,7 @@ const connectDB = require('./config/db');
 
 const io=new Server(server,{
     cors:{
-        origin:'https://mern-stack-sample.vercel.app',
+        origin:true,
         methods:['GET','POST'],
         credentials:true
     }
