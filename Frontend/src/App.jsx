@@ -1,5 +1,5 @@
 import React from 'react'
-import Login from './Auth/Login';
+import Login from './auth/Login';
 import Navbar from './component/Navbar';
 import Home from './pages/Home';
 import About from './pages/About';

@@ -63,7 +63,7 @@ const PORT=process.env.PORT||3000;
 const connectServer=async ()=>{
     try{
     await connectDB();
-    server.listen(PORT,()=>{
+    server.listen(PORT,'0.0.0.0',()=>{
     console.log(`Server running on Port:http://localhost:${PORT}`)
     })
     }
