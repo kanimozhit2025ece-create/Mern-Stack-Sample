@@ -8,7 +8,7 @@ const TodoApi = () => {
     const [todos,setTodos]= useState([])
     const [task,setTask]= useState("");
     const [editing,setEditing]=useState(false);
-    const API = 'http://localhost:3000/todo/';
+    const API = 'https://mern-stack-sample.onrender.com/todo/';
     useEffect(()=>{
         fetchApi();
     },[])

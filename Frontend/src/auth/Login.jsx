@@ -9,7 +9,7 @@ const Login = () => {
 });
 
   const navigate = useNavigate();
-  const API = 'http://localhost:3000'
+  const API = 'https://mern-stack-sample.onrender.com'
 
   const userSchema=z.object({
       email : z.string().email("Invalid Email"),
